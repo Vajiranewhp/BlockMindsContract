@@ -1,0 +1,54 @@
+{
+    "functions": [
+        {
+            "name": "postArticle",
+            "type": "Function",
+            "payable": false,
+            "onlyOwner": false,
+            "inputs": [
+                {
+                    "name": "data",
+                    "type": "BYTES"
+                }
+            ],
+            "outputs": [
+                {
+                    "name": "articleIndex",
+                    "type": "UINT32"
+                }
+            ]
+        },
+        {
+            "name": "getArticleCount",
+            "type": "Function",
+            "payable": false,
+            "onlyOwner": false,
+            "inputs": [
+                {
+                    "name": "dummy",
+                    "type": "UINT8"
+                }
+            ],
+            "outputs": [
+                {
+                    "name": "count",
+                    "type": "UINT32"
+                }
+            ]
+        },
+        {
+            "name": "getArticle",
+            "type": "Function",
+            "payable": false,
+            "onlyOwner": false,
+            "inputs": [
+                {
+                    "name": "index",
+                    "type": "UINT32"
+                }
+            ],
+            "outputs": []
+        }
+    ],
+    "events": []
+}
